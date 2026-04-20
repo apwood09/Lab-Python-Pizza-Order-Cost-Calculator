@@ -1,0 +1,27 @@
+START 
+    PROMPT user for "size" (small or large)
+    PROMPT user for "topping_count" (integer)
+    PROMPT user for "distance" (float/integer)
+
+    /*  pizza size input */
+    if size is "small :
+        base_cost = 8
+    ELSE IF size is "large" :
+        base_cost = 12
+    ELSE: 
+        PRINT "Invalid size" and exit 
+
+    /*  topping cost calculation */
+    topping_cost = topping_count * 1
+
+    /*  distance input */
+    IF distance <= 5: 
+        delivery_fee = 2
+    ELSE: 
+        delivery_fee = 2 + (distance -5) * 1
+
+    /*  total cost calculation */
+    total_cost = base_cost + topping_cost + delivery_fee
+
+    DISPLAY "Total Cost: $[total_cost]"
+END
